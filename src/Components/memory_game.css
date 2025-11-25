@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    font-family: "Poppins", sans-serif;
+    background-color: #FAFAFA;
+    color: #2E5077;
+}
+
+
+.heading {
+    margin-bottom: 12px;
+    font-weight: 700;
+    font-size: 2rem;
+    text-align: center;
+    color: #2E5077;
+}
+
+/* Layout */
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    min-height: 100vh;
+}
+
+/* Input label */
+.grid {
+    margin: 18px 0;
+    font-size: 1.1rem;
+}
+
+/* Input */
+.insidegrid {
+    border: 2px solid #6CA6C1;
+    border-radius: 6px;
+    padding: 6px 8px;
+    margin-left: 6px;
+    width: 60px;
+    text-align: center;
+    font-size: 1rem;
+    background-color: white;
+    color: #2E5077;
+}
+
+.insidegrid:focus {
+    outline: none;
+    border-color: #2E5077;
+}
+
+/* Game board */
+.board {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    margin-top: 22px;
+    background-color: #F2E9D8;
+    border-radius: 10px;
+}
+
+
+.designCard {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+
+    background-color: #D2D2D2;
+    color: #2E5077;
+
+    transition: 0.2s ease;
+}
+
+.designCard:hover {
+    background-color: #C1C1C1;
+}
+
+.designCard.flipped {
+    background-color: #6CA6C1;
+    color: white;
+}
+
+.designCard.solved {
+    background-color: #2E5077;
+    color: white;
+}
+
+
+.winning {
+    margin-top: 20px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #2E5077;
+}
+
+
+button {
+    margin-top: 18px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    background-color: #6CA6C1;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #2E5077;
+}
+.designCard {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #c9baba; 
+    color: #2E5077;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.designCard.flipped {
+    background-color: #54a4c9; 
+    color: white;
+}
+
+.designCard.solved {
+    background-color: #2E5077; 
+    color: white;
+}
+
+.designCard.mismatch {
+    background-color: #e25b5b;
+    color: white;
+}
